@@ -18,6 +18,6 @@ When I'm not writing code, you can usually find me:
 - 🏋️ Working out and diving into fitness nutrition
 
 ### 📫 Let's Connect!
-- 💼 LinkedIn: [Link]
+- 💼 LinkedIn: www.gmail.com
 - 🌐 Portfolio: [Link]
 - 📧 Email: [Your Email]
