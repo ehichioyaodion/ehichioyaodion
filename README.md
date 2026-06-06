@@ -22,11 +22,11 @@ When I'm not writing code, you can usually find me:
 - 🌐 Portfolio: [Link]
 - 📧 Email: [Your Email]
 
-\`\`\`javascript
+```javascript
 const developer = {
   name: "Spite",
   role: "Fullstack Developer",
   isCoding: true
 };
-\`\`\`
+```
 
