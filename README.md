@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi there, I'm [Your Name]! 👋
 
-<!--
-**ehichioyaodion/ehichioyaodion** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Brief, catchy one-or-two sentence introduction about who you are, what you build, and what drives you.
 
-Here are some ideas to get you started:
+### 🛠️ Tech Stack & Tools
+- **Frontend:** React, Next.js, Vite, HTML5, CSS3, JavaScript
+- **Backend & Databases:** Node.js, Express, PostgreSQL, MongoDB
+- **Mobile Development & Workflow:** [Mention any specific tools or frameworks you use]
+- **Design & Version Control:** Git, GitHub, Figma
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 What I'm Working On
+- 🔭 I’m currently working on [Project Name or Portfolio]
+- 🌱 I’m currently learning [A framework, language, or system design concept]
+- 💬 Ask me about fullstack web development, building responsive UIs, or digital architecture.
+
+### 🎵 Beyond Coding
+When I'm not writing code, you can usually find me:
+- 🎹 Playing music (Keyboard, bass, or drums)
+- 🎮 Gaming (Clash of Clans, Call of Duty)
+- 🏋️ Working out and diving into fitness nutrition
+
+### 📫 Let's Connect!
+- 💼 LinkedIn: [Link]
+- 🌐 Portfolio: [Link]
+- 📧 Email: [Your Email]
