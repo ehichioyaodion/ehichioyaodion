@@ -21,3 +21,12 @@ When I'm not writing code, you can usually find me:
 - 💼 LinkedIn: www.gmail.com
 - 🌐 Portfolio: [Link]
 - 📧 Email: [Your Email]
+
+\`\`\`javascript
+const developer = {
+  name: "Spite",
+  role: "Fullstack Developer",
+  isCoding: true
+};
+\`\`\`
+
